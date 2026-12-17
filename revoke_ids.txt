@@ -1,3 +1,1 @@
-# Fast Redeemer revoke list
-# One HWID or Key ID per line
-# Lines starting with # are ignored
+# Put one revoked Key ID per line. Remove a line to unban.
